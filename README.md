@@ -33,12 +33,12 @@ Contabo supports VPS, dedicated servers and storage through MyBill.
 
 ## Requirements
 
-- MyBill 1.0.50 or newer
+- MyBill 1.0.61 or newer
 - A licensed MyBill installation
 
 ## Version
 
-Current release: **1.0.0**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-contabo/releases) page.
+Current release: **1.0.1**. See [CHANGELOG.md](CHANGELOG.md) and the [Releases](https://github.com/mybill-self/mybill-contabo/releases) page.
 
 ## Support
 
